@@ -21,10 +21,10 @@ namespace Muck.Content.Tiles
             Main.tileSpelunker[Type] = true;
             Main.tileWaterDeath[Type] = false;
             TileObjectData.newTile.CopyFrom(TileObjectData.Style3x3Wall);
-            TileObjectData.newTile.Width = 4;
-            TileObjectData.newTile.Height = 4;
+            TileObjectData.newTile.Width = 5;
+            TileObjectData.newTile.Height = 3;
             TileObjectData.newTile.Origin = new Point16(2, 2);
-            TileObjectData.newTile.CoordinateHeights = new int[] { 16, 16, 16, 16 };
+            TileObjectData.newTile.CoordinateHeights = new int[] { 16, 16, 16 };
             TileObjectData.newTile.LavaDeath = true;
             TileObjectData.addTile(Type);
 
