@@ -16,6 +16,11 @@ Items: {
 		Tooltip: ""
 		DisplayName: Pride Flag
 	}
+
+	Rock: {
+		DisplayName: Rock
+		Tooltip: ""
+	}
 }
 
 NPCs: {
